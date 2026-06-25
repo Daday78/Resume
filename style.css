@@ -1,0 +1,191 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#102a0f;
+    color:white;
+    overflow-x:hidden;
+}
+
+.bg-animation{
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at 20% 20%,#3b82f630,transparent),
+    radial-gradient(circle at 80% 30%,#06b6d430,transparent),
+    radial-gradient(circle at 50% 80%,#9333ea30,transparent);
+    z-index:-1;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    position:fixed;
+    width:100%;
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,.05);
+    z-index:100;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero h2{
+    margin-top:10px;
+    color:#a5f3fc;
+}
+
+.hero p{
+    margin:20px auto;
+    max-width:700px;
+}
+
+.btn,
+.btn-outline{
+    display:inline-block;
+    padding:12px 25px;
+    border-radius:30px;
+    margin:10px;
+    text-decoration:none;
+}
+
+.btn{
+    background:#38bdf8;
+    color:black;
+}
+
+.btn-outline{
+    border:1px solid #38bdf8;
+    color:#38bdf8;
+}
+
+.glass{
+    width:90%;
+    max-width:1000px;
+    margin:40px auto;
+    padding:30px;
+    border-radius:20px;
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.1);
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+}
+
+.card{
+    background:rgba(255,255,255,.05);
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+}
+
+.card h3{
+    font-size:2rem;
+    color:#38bdf8;
+}
+
+#skills,
+#experience{
+    width:90%;
+    max-width:1000px;
+    margin:80px auto;
+}
+
+#skills h2,
+#experience h2{
+    margin-bottom:30px;
+}
+
+.skill{
+    margin-bottom:20px;
+}
+
+.bar{
+    background:#1e293b;
+    height:12px;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.bar div{
+    height:100%;
+    background:linear-gradient(
+    90deg,
+    #38bdf8,
+    #06b6d4
+    );
+}
+
+.timeline{
+    border-left:3px solid #38bdf8;
+    padding-left:25px;
+}
+
+.timeline-item{
+    margin-bottom:40px;
+}
+
+.timeline-item h3{
+    color:#38bdf8;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.2rem;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+}z
